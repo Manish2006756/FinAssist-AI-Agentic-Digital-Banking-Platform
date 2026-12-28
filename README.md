@@ -1,4 +1,4 @@
-# LoanAssist AI
+# FinAssist AI | Agentic Digital Banking Platform
 
 LoanAssist is a FastAPI support agent for a fictional INR loan portfolio. A signed-in customer can ask about a loan, check instalments and payments, search policy passages, and file a complaint for human review. Gemini chooses among six native functions. The application executes each requested function against a customer-scoped service and sends its observed result back to the model.
 
